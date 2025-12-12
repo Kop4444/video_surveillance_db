@@ -1,18 +1,23 @@
-# Система видеонаблюдения - База данных
+# 🎥 Система видеонаблюдения - База данных PostgreSQL
 
-## Описание проекта
-База данных для системы видеонаблюдения, содержащая информацию о камерах, локациях, инцидентах и техническом обслуживании. Проект реализован в Docker-контейнере с PostgreSQL.
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15-blue)
+![Docker](https://img.shields.io/badge/Docker-✓-green)
+![License](https://img.shields.io/badge/License-MIT-yellow)
 
-## Быстрый старт
+## 📋 Описание проекта
+
+База данных для системы видеонаблюдения, содержащая информацию о камерах, локациях, инцидентах и техническом обслуживании. Проект запускается в Docker-контейнере одной командой.
+
+## 🚀 Быстрый старт
 
 ### Предварительные требования
-- Установленный Docker и Docker Compose
-- 2 ГБ свободного места на диске
-- Порты 5432 свободен на хосте
+- [Docker](https://www.docker.com/products/docker-desktop)
+- [Docker Compose](https://docs.docker.com/compose/install/)
+- Git (для клонирования)
 
 ### Установка и запуск
 
-1. Клонируйте репозиторий (или скопируйте файлы)
-2. Перейдите в папку проекта:
-   ```bash
-   cd video_DB
+1. **Клонируйте репозиторий:**
+```bash
+git clone https://github.com/Kop4444/video_surveillance_db.git
+cd video_surveillance_db
